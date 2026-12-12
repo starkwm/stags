@@ -1,6 +1,6 @@
 # stags
 
-Stark Window Tags for macOS.
+Window tagging for macOS.
 
 `stags` assigns one or more tags to each window in the active macOS Space. Choose which tags to show, and the daemon parks other windows at a display edge. It does not switch native Spaces.
 
