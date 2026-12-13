@@ -1,3 +1,7 @@
+<p align="center">
+    <img src="docs/stags-banner.png" alt="stags" width="600">
+</p>
+
 # stags
 
 Window tagging for macOS.
